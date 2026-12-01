@@ -1,302 +1,233 @@
-# 🚀 AstroWind
+# SSTDV : Synthetic Spatio-Temporal Data Vault
 
-<img src="https://raw.githubusercontent.com/arthelokyo/.github/main/resources/astrowind/lighthouse-score.png" align="right"
-     alt="AstroWind Lighthouse Score" width="100" height="358">
+**SSTDV (Synthetic Spatio-Temporal Data Vault)** is a research project for generating and evaluating synthetic data from real-world spatio-temporal data.
 
-🌟 _Most *starred* & *forked* Astro theme in 2022, 2023 & 2024_. 🌟
+🌐 **Website:** [https://sstdv-project.github.io](https://sstdv-project.github.io)\
+💻 **GitHub:** [github.com/SSTDV-Project](https://github.com/SSTDV-Project/)
 
-**AstroWind** is a free and open-source template to make your website using **[Astro 5.0](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/)**. Ready to start a new project and designed taking into account web best practices.
-
-- ✅ **Production-ready** scores in **PageSpeed Insights** reports.
-- ✅ Integration with **Tailwind CSS** supporting **Dark mode** and **_RTL_**.
-- ✅ **Fast and SEO friendly blog** with automatic **RSS feed**, **MDX** support, **Categories & Tags**, **Social Share**, ...
-- ✅ **Image Optimization** (using new **Astro Assets** and **Unpic** for Universal image CDN).
-- ✅ Generation of **project sitemap** based on your routes.
-- ✅ **Open Graph tags** for social media sharing.
-- ✅ **Analytics** built-in Google Analytics, and Splitbee integration.
-
-<br>
-
-![AstroWind Theme Screenshot](https://raw.githubusercontent.com/arthelokyo/.github/main/resources/astrowind/screenshot-astrowind-1.0.png)
-
-[![arthelokyo](https://custom-icon-badges.demolab.com/badge/made%20by%20-arthelokyo-556bf2?style=flat-square&logo=arthelokyo&logoColor=white&labelColor=101827)](https://github.com/arthelokyo)
-[![License](https://img.shields.io/github/license/arthelokyo/astrowind?style=flat-square&color=dddddd&labelColor=000000)](https://github.com/arthelokyo/astrowind/blob/main/LICENSE.md)
-[![Maintained](https://img.shields.io/badge/maintained%3F-yes-brightgreen.svg?style=flat-square)](https://github.com/arthelokyo)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](https://github.com/arthelokyo/astrowind#contributing)
-[![Known Vulnerabilities](https://snyk.io/test/github/arthelokyo/astrowind/badge.svg?style=flat-square)](https://snyk.io/test/github/arthelokyo/astrowind)
-[![Stars](https://img.shields.io/github/stars/arthelokyo/astrowind.svg?style=social&label=stars&maxAge=86400&color=ff69b4)](https://github.com/arthelokyo/astrowind)
-[![Forks](https://img.shields.io/github/forks/arthelokyo/astrowind.svg?style=social&label=forks&maxAge=86400&color=ff69b4)](https://github.com/arthelokyo/astrowind)
-
-<br>
+![SSTDV Main Figure](./src/assets/images/SSTDV_main_figure.png)
 
 <details open>
 <summary>Table of Contents</summary>
 
-- [Demo](#demo)
-- [Upcoming: AstroWind 2.0 – We Need Your Vision!](#-upcoming-astrowind-20--we-need-your-vision)
-- [TL;DR](#tldr)
-- [Getting started](#getting-started)
-  - [Project structure](#project-structure)
+- [About](#about)
+  - [Research Goals](#research-goals)
+  - [Research Areas](#research-areas)
+  - [Research Team](#research-team)
+  - [Research Outcomes](#research-outcomes)
+- [Website Contents](#website-contents)
+- [Open-Source Software](#open-source-software)
+- [Development](#development)
+  - [Project Structure](#project-structure)
   - [Commands](#commands)
-  - [Configuration](#configuration)
-  - [Deploy](#deploy)
-- [Frequently Asked Questions](#frequently-asked-questions)
-- [Related Projects](#related-projects)
-- [Contributing](#contributing)
+  - [Deployment](#deployment)
+- [Contact](#contact)
 - [Acknowledgements](#acknowledgements)
 - [License](#license)
 
 </details>
 
-<br>
+## About
 
-## Demo
+### Research Goals
 
-📌 [https://astrowind.vercel.app/](https://astrowind.vercel.app/)
+Developing high-quality synthetic spatio-temporal data generation and evaluation technologies through domain knowledge-aware source data enhancement, applied and validated in medical imaging and environmental domains.
 
-<br>
+| Goal                         | Description                                                                                                                                                         |
+| :--------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Data Quality Enhancement** | Correct inherent errors in source data, resolve inter-modal inconsistencies, and generate continuous high-resolution spatio-temporal data.                          |
+| **Data Augmentation**        | Address data imbalance and bias, including anomalies, lesions, and extreme events, through knowledge-based structure and dynamics modeling of spatio-temporal data. |
+| **Data Inference**           | Generate data that is difficult to collect in the real world or not collected across time, space, or individuals through multivariate correlation modeling.         |
 
-## 🔔 Upcoming: AstroWind 2.0 – We Need Your Vision!
+### Research Areas
 
-We're embarking on an exciting journey with **AstroWind 2.0**, and we want you to be a part of it! We're currently taking the first steps in developing this new version and your insights are invaluable. Join the discussion and share your feedback, ideas, and suggestions to help shape the future of **AstroWind**. Let's make **AstroWind 2.0** even better, together!
+Research directions for synthetic data generation, quality evaluation, and validation.
 
-[Share Your Feedback in Our Discussion!](https://github.com/arthelokyo/astrowind/discussions/392)
+#### 1. Synthetic Data Generation
 
-<br>
+- 🧠 **Knowledge Encoding** : Encode domain prior knowledge, including structures, dynamics, and physical constraints, into computable representations and generative models.
+- 🎯 **Objective-Reinforced** : Train generative models guided by domain-specific objectives and reward functions.
+- 🌊 **Data Assimilation** : Improve spatio-temporal synthesis accuracy by correcting accumulated errors and data gaps through data perturbation techniques.
+- 🔗 **Relationship Modeling** : Model correlations, causality, and teleconnections among multivariate spatio-temporal variables for learning- and inference-based generation.
 
-## TL;DR
+#### 2. Quality Evaluation
 
-```shell
-npm create astro@latest -- --template arthelokyo/astrowind
-```
+- 📊 **Statistical Similarity** : Evaluate distributional similarity and inter-variable correlations between synthetic and real data.
+- ✅ **Objective Relevance** : Assess the contribution of synthetic data to downstream AI model performance using fixed models and domain-specific evaluation metrics.
+- 🧑‍⚕️ **Expert Turing Test** : Develop domain-expert evaluation protocols to validate the realism and utility of synthetic spatio-temporal data.
 
-## Getting started
+#### 3. Validation & Commercialization
 
-**AstroWind** tries to give you quick access to creating a website using [Astro 5.0](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/). It's a free theme which focuses on simplicity, good practices and high performance.
+- 🩺 **Use Cases** : Validate synthetic data through applications in brain aging, neurodegenerative disease prediction, and breast cancer post-surgical outcome prediction.
+- 🌐 **Open Release & Services** : Release synthetic datasets and software, and provide cloud-based digital services for open access and subscription-based commercialization.
 
-Very little vanilla javascript is used only to provide basic functionality so that each developer decides which framework (React, Vue, Svelte, Solid JS...) to use and how to approach their goals.
+### Research Team
 
-In this version the template supports all the options in the `output` configuration, `static`, `hybrid` and `server`, but the blog only works with `prerender = true`. We are working on the next version and aim to make it fully compatible with SSR.
+A collaborative team of academic, public research, and industry partners working on synthetic spatio-temporal data generation, evaluation, and validation.
 
-### Project structure
+| Institution            | Roles                                                                                                                                                          |
+| :--------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **KAIST**              | <ul><li>Brain MRI-based shape extraction and conditional image generation</li><li>Evaluation using classification, detection, and prediction metrics</li></ul> |
+| **Dongguk University** | <ul><li>Multivariate distribution similarity evaluation</li><li>Evaluation of longitudinal brain MRI synthesis</li></ul>                                       |
+| **Beamworks**          | <ul><li>Post-surgical breast MRI generation for medical twin-based surgical planning</li></ul>                                                                 |
+| **KIOST**              | <ul><li>Spatiotemporal dependency learning</li><li>Sea surface temperature forecasting</li></ul>                                                               |
 
-Inside **AstroWind** template, you'll see the following folders and files:
+### Research Outcomes
+
+| Open-source Software | Open Datasets | Use Cases |
+| :------------------: | :-----------: | :-------: |
+|          14          |       7       |     2     |
+
+## Website Contents
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Page</th>
+      <th align="left">Section</th>
+      <th align="left">Contents</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2"><b>Home</b></td>
+      <td>Project overview, research goals and areas, research team, resources, outcomes, contact</td>
+    </tr>
+    <tr>
+      <td rowspan="3"><b>Research</b></td>
+    </tr>
+    <tr>
+      <td>Generation</td>
+      <td>Knowledge Encoding, Objective-Reinforced, Data Assimilation, Relationship Modeling</td>
+    </tr>
+    <tr>
+      <td>Evaluation</td>
+      <td>Statistical Similarity (univariate, multivariate, LMM-based longitudinal), Objective Relevance, Expert Turing Test</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><b>Use Cases</b></td>
+      <td>Virtual Brain</td>
+      <td>Longitudinal brain MRI and MMSE score synthesis for neurodegenerative disease</td>
+    </tr>
+    <tr>
+      <td>Breast Cancer Surgical Simulation</td>
+      <td>Post-operative breast MRI prediction from pre-operative MRI and surgical plan</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><b>Publications &amp; Patents</b></td>
+      <td>Publications</td>
+      <td>Research publications</td>
+    </tr>
+    <tr>
+      <td>Patents</td>
+      <td>Patents</td>
+    </tr>
+    <tr>
+      <td rowspan="2"><b>Software</b></td>
+    </tr>
+    <tr>
+      <td>Software</td>
+      <td>Open-source software repositories</td>
+    </tr>
+  </tbody>
+</table>
+
+## Open-Source Software
+
+**Generation**
+
+| Area                  | Repository                                                                      | Description                                                                                |
+| :-------------------- | :------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------- |
+| Knowledge Encoding    | [BrainShapeToolKit](https://github.com/SSTDV-Project/BrainShapeToolKit)         | Brain MRI-based shape extraction                                                           |
+| Knowledge Encoding    | [DiffAM](https://github.com/SSTDV-Project/DiffAM)                               | Spine CT-based anatomical modeling                                                         |
+| Knowledge Encoding    | [VCM](https://github.com/SSTDV-Project/VCM)                                     | Conditional brain MRI image generation                                                     |
+| Knowledge Encoding    | [HF-GAN](https://github.com/SSTDV-Project/HF-GAN)                               | High-fidelity unified brain MRI synthesis                                                  |
+| Objective-Reinforced  | [DiffuAug](https://github.com/SSTDV-Project/DiffuAug)                           | Breast MRI generation using Classifier-Free Diffusion Guidance with DDPM and DDIM sampling |
+| Data Assimilation     | [KIOST-3D-VAR-DA](https://github.com/SSTDV-Project/KIOST-3D-VAR-DA)             | 3D-Var data assimilation with deep learning for spatiotemporal ocean data generation       |
+| Relationship Modeling | [KIOST-SST-EVL](https://github.com/SSTDV-Project/KIOST-SST-EVL)                 | EVL-based SST forecasting for temporal extreme event modeling                              |
+| Relationship Modeling | [KIOST-SST-Downscaling](https://github.com/SSTDV-Project/KIOST-SST-Downscaling) | GAN-based SST downscaling for spatial relation modeling                                    |
+
+**Evaluation**
+
+| Area                   | Repository                                                    | Description                                                                               |
+| :--------------------- | :------------------------------------------------------------ | :---------------------------------------------------------------------------------------- |
+| Statistical Similarity | [EvalDistSim](https://github.com/SSTDV-Project/EvalDistSim)   | 1D data distribution similarity via KS test, KL divergence, and Jensen-Shannon divergence |
+| Statistical Similarity | [EvalCorrSyn](https://github.com/SSTDV-Project/EvalCorrSyn)   | Evaluation of multivariate distribution similarity in synthetic data                      |
+| Statistical Similarity | [EvalSynLongD](https://github.com/SSTDV-Project/EvalSynLongD) | Statistical similarity of real and synthetic longitudinal data                            |
+
+<!-- ## Development
+
+### Project Structure
 
 ```
 /
+├── .github/workflows/
+│   └── actions.yaml            # GitHub Pages deployment
 ├── public/
-│   ├── _headers
-│   └── robots.txt
+│   └── images/                 # Images used in pages (logos, figures)
 ├── src/
 │   ├── assets/
 │   │   ├── favicons/
 │   │   ├── images/
 │   │   └── styles/
-│   │       └── tailwind.css
 │   ├── components/
-│   │   ├── blog/
 │   │   ├── common/
 │   │   ├── ui/
-│   │   ├── widgets/
-│   │   │   ├── Header.astro
-│   │   │   └── ...
-│   │   ├── CustomStyles.astro
-│   │   ├── Favicons.astro
-│   │   └── Logo.astro
-│   ├── content/
-│   │   ├── post/
-│   │   │   ├── post-slug-1.md
-│   │   │   ├── post-slug-2.mdx
-│   │   │   └── ...
-│   │   └-- config.ts
+│   │   └── widgets/            # Hero, Features, Stats, Header, Footer, ...
+│   ├── config/
+│   │   └── externalLinks.ts    # External links (GitHub, etc.)
+│   ├── i18n/
+│   │   ├── en.json             # English UI text and page contents
+│   │   ├── ko.json
+│   │   └── index.ts            # Supported locales and t() helper
 │   ├── layouts/
-│   │   ├── Layout.astro
-│   │   ├── MarkdownLayout.astro
-│   │   └── PageLayout.astro
 │   ├── pages/
-│   │   ├── [...blog]/
-│   │   │   ├── [category]/
-│   │   │   ├── [tag]/
-│   │   │   ├── [...page].astro
-│   │   │   └── index.astro
-│   │   ├── index.astro
+│   │   ├── index.astro         # Redirects to /{lang}/
 │   │   ├── 404.astro
-│   │   ├-- rss.xml.ts
-│   │   └── ...
-│   ├── utils/
-│   ├── config.yaml
-│   └── navigation.js
-├── package.json
+│   │   └── [lang]/
+│   │       ├── index.astro     # Home
+│   │       ├── research/       # Research overview, generation, evaluation
+│   │       ├── use-cases/
+│   │       ├── publications/
+│   │       └── software/       # Software list + detail pages
+│   ├── config.yaml             # Site settings and SEO metadata
+│   └── navigation.ts           # Header / footer links
 ├── astro.config.ts
-└── ...
+└── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+- Most page text lives in `src/i18n/en.json`; the home, publications, and software pages define their content directly in the `.astro` files.
+- To add a publication or patent, edit the `publications` / `patents` arrays in `src/pages/[lang]/publications/index.astro`.
+- To add a software repository, add a table row in `src/pages/[lang]/software/index.astro`. -->
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+<!-- ### Commands
 
-Any static assets, like images, can be placed in the `public/` directory if they do not require any transformation or in the `assets/` directory if they are imported directly.
+All commands are run from the root of the project:
 
-[![Edit AstroWind on CodeSandbox](https://codesandbox.io/static/img/play-codesandbox.svg)](https://githubbox.com/arthelokyo/astrowind/tree/main) [![Open in Gitpod](https://svgshare.com/i/xdi.svg)](https://gitpod.io/?on=gitpod#https://github.com/arthelokyo/astrowind) [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/arthelokyo/astrowind)
+| Command           | Action                                                 |
+| :---------------- | :----------------------------------------------------- |
+| `npm install`     | Install dependencies                                   |
+| `npm run dev`     | Start local dev server at `localhost:4000`             |
+| `npm run build`   | Build the production site to `./dist/`                 |
+| `npm run preview` | Preview the build locally before deploying             |
+| `npm run check`   | Check the project for errors (Astro, ESLint, Prettier) |
+| `npm run fix`     | Run ESLint and format code with Prettier               | -->
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file `README.md`. Update `src/config.yaml` and contents. Have fun!
+<!-- ### Deployment
 
-<br>
+The site is deployed to **GitHub Pages** automatically by GitHub Actions ([`.github/workflows/actions.yaml`](./.github/workflows/actions.yaml)) on every push to the `main` branch. The workflow builds the site with `npm run build` and publishes the `./dist` folder. -->
 
-### Commands
+## Contact
 
-All commands are run from the root of the project, from a terminal:
-
-| Command             | Action                                             |
-| :------------------ | :------------------------------------------------- |
-| `npm install`       | Installs dependencies                              |
-| `npm run dev`       | Starts local dev server at `localhost:4321`        |
-| `npm run build`     | Build your production site to `./dist/`            |
-| `npm run preview`   | Preview your build locally, before deploying       |
-| `npm run check`     | Check your project for errors                      |
-| `npm run fix`       | Run Eslint and format codes with Prettier          |
-| `npm run astro ...` | Run CLI commands like `astro add`, `astro preview` |
-
-<br>
-
-### Configuration
-
-Basic configuration file: `./src/config.yaml`
-
-```yaml
-site:
-  name: 'Example'
-  site: 'https://example.com'
-  base: '/' # Change this if you need to deploy to Github Pages, for example
-  trailingSlash: false # Generate permalinks with or without "/" at the end
-
-  googleSiteVerificationId: false # Or some value,
-
-# Default SEO metadata
-metadata:
-  title:
-    default: 'Example'
-    template: '%s — Example'
-  description: 'This is the default meta description of Example website'
-  robots:
-    index: true
-    follow: true
-  openGraph:
-    site_name: 'Example'
-    images:
-      - url: '~/assets/images/default.png'
-        width: 1200
-        height: 628
-    type: website
-  twitter:
-    handle: '@twitter_user'
-    site: '@twitter_user'
-    cardType: summary_large_image
-
-i18n:
-  language: en
-  textDirection: ltr
-
-apps:
-  blog:
-    isEnabled: true # If the blog will be enabled
-    postsPerPage: 6 # Number of posts per page
-
-    post:
-      isEnabled: true
-      permalink: '/blog/%slug%' # Variables: %slug%, %year%, %month%, %day%, %hour%, %minute%, %second%, %category%
-      robots:
-        index: true
-
-    list:
-      isEnabled: true
-      pathname: 'blog' # Blog main path, you can change this to "articles" (/articles)
-      robots:
-        index: true
-
-    category:
-      isEnabled: true
-      pathname: 'category' # Category main path /category/some-category, you can change this to "group" (/group/some-category)
-      robots:
-        index: true
-
-    tag:
-      isEnabled: true
-      pathname: 'tag' # Tag main path /tag/some-tag, you can change this to "topics" (/topics/some-category)
-      robots:
-        index: false
-
-    isRelatedPostsEnabled: true # If a widget with related posts is to be displayed below each post
-    relatedPostsCount: 4 # Number of related posts to display
-
-analytics:
-  vendors:
-    googleAnalytics:
-      id: null # or "G-XXXXXXXXXX"
-
-ui:
-  theme: 'system' # Values: "system" | "light" | "dark" | "light:only" | "dark:only"
-```
-
-<br>
-
-#### Customize Design
-
-To customize Font families, Colors or more Elements refer to the following files:
-
-- `src/components/CustomStyles.astro`
-- `src/assets/styles/tailwind.css`
-
-### Deploy
-
-#### Deploy to production (manual)
-
-You can create an optimized production build with:
-
-```shell
-npm run build
-```
-
-Now, your website is ready to be deployed. All generated files are located at
-`dist` folder, which you can deploy the folder to any hosting service you
-prefer.
-
-#### Deploy to Netlify
-
-Clone this repository on your own GitHub account and deploy it to Netlify:
-
-[![Netlify Deploy button](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/arthelokyo/astrowind)
-
-#### Deploy to Vercel
-
-Clone this repository on your own GitHub account and deploy to Vercel:
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Farthelokyo%2Fastrowind)
-
-<br>
-
-## Frequently Asked Questions
-
-- Why?
--
--
-
-<br>
-
-## Related projects
-
-- [TailNext](https://tailnext.vercel.app/) - Free template using Next.js 14 and Tailwind CSS with the new App Router.
-- [Qwind](https://qwind.pages.dev/) - Free template to make your website using Qwik + Tailwind CSS.
-
-## Contributing
-
-If you have any ideas, suggestions or find any bugs, feel free to open a discussion, an issue or create a pull request.
-That would be very useful for all of us and we would be happy to listen and take action.
+- **Email:** [jinahpark@kaist.ac.kr](mailto:jinahpark@kaist.ac.kr), [khskhs@kaist.ac.kr](mailto:khskhs@kaist.ac.kr)
+- **GitHub:** [github.com/SSTDV-Project](https://github.com/SSTDV-Project/)
 
 ## Acknowledgements
 
-Initially created by **Arthelokyo** and maintained by a community of [contributors](https://github.com/arthelokyo/astrowind/graphs/contributors).
+This work was supported by **Institute for Information & Communications Technology Promotion (IITP)** grant funded by **the Korea government (MSIT)** (No.00223446, Development of object-oriented synthetic data generation and evaluation methods).
 
 ## License
 
-**AstroWind** is licensed under the MIT license — see the [LICENSE](./LICENSE.md) file for details.
+The website is built on the [AstroWind](https://github.com/arthelokyo/astrowind) template, and its source code is licensed under the MIT license. See the [LICENSE](./LICENSE.md) file for details.
+
+<!-- The site is built with [Astro](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/) (based on the AstroWind template). All pages are served under a locale prefix (currently `en`); the root `/` redirects to the visitor's preferred language. -->
